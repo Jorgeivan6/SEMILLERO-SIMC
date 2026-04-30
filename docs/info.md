@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Este es un proyecto de prueba que estamos realizando en el semillero simic
 
 ## How to test
 
-Explain how to use your project
+Conectamos varias entradas y salidas a los diferentes elementos de la aplicacion final.
 
 ## External hardware
 
