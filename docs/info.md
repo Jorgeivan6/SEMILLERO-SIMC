@@ -17,4 +17,4 @@ Conectamos varias entradas y salidas a los diferentes elementos de la aplicacion
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Este circuito integrado usa un chip basado en cristal, servomotores, leds, entre otros componentes relevante.
